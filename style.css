@@ -1,0 +1,140 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: rgb(204, 220, 237);
+    background: content-box"Ajmal";
+}
+
+/* --- Mobile Phones (0px – 600px) --- */
+@media screen and (max-width: 600px) {
+    body {
+        font-size: 14px;
+        padding: 20px;
+    }
+    header{
+        padding: 50px;
+    }
+    section {
+        width: 95%;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+    .Positive{
+    background-image: url(./AI\ bg.jpg);
+    }
+}
+
+/* --- Tablets (600px – 900px) --- */
+@media screen and (min-width: 600px) and (max-width: 900px) {
+    body {
+        font-size: 16px;
+        
+    }
+
+    section {
+        width: 90%;
+       
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+}
+
+/* --- Small Laptops (900px – 1200px) --- */
+@media screen and (min-width: 900px) and (max-width: 1200px) {
+    body {
+        font-size: 17px;
+    }
+
+    section {
+        width: 85%;
+    }
+}
+
+/* --- Large Screens (1200px and above) --- */
+@media screen and (min-width: 1200px) {
+    body {
+        font-size: 18px;
+    }
+
+    section {
+        width: 70%;
+    }
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: linear-gradient(120deg, #6a11cb, #2575fc);
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 40px 20px;
+    font-size: 24px;
+}
+
+section {
+    background: rgba(255,255,255,0.15);
+    padding: 25px;
+    width: 80%;
+    margin: 25px auto;
+    border-radius: 12px;
+    backdrop-filter: blur(6px);
+    color: white;
+}
+section ul li{
+    margin-top: 10px ;
+}
+section ol li{
+    margin-top: 20px;
+}
+
+h2 {
+    color: #ffe455;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: rgba(0,0,0,0.3);
+}
+
+span{
+    color: red;
+}
+
+.Positive{
+    background-image: url(./Ai2.png);
+    background-size: 500px 500px;
+    background-position: right;
+    background-repeat: no-repeat;
+    animation: reveal;
+    animation-duration: 5s;
+    animation-timing-function: ease-in;
+    scroll-behavior: smooth;
+    transition: ease-in-out;
+
+}
+@keyframes reveal{
+    0%{
+        background-position: left;
+        font-size: 0;
+        
+    }
+    100%{
+        background-position: right;
+    }
+}
+/* section img{
+    position: relative;
+    left: 500px;
+    top: -400px;
+} */
+
